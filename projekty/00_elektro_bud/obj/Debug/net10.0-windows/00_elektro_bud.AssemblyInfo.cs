@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("00_elektro_bud")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+9786880fa2f43295da434bbe69496d84cba612a6")]
 [assembly: System.Reflection.AssemblyProductAttribute("00_elektro_bud")]
 [assembly: System.Reflection.AssemblyTitleAttribute("00_elektro_bud")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "D:\\00_elektro_bud\\00_elektro_bud.csproj": {}
+    "D:\\PracowniaProjektowaniaAplikacjiDesktopowych\\projekty\\00_elektro_bud\\00_elektro_bud.csproj": {}
   },
   "projects": {
-    "D:\\00_elektro_bud\\00_elektro_bud.csproj": {
+    "D:\\PracowniaProjektowaniaAplikacjiDesktopowych\\projekty\\00_elektro_bud\\00_elektro_bud.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "D:\\00_elektro_bud\\00_elektro_bud.csproj",
+        "projectUniqueName": "D:\\PracowniaProjektowaniaAplikacjiDesktopowych\\projekty\\00_elektro_bud\\00_elektro_bud.csproj",
         "projectName": "00_elektro_bud",
-        "projectPath": "D:\\00_elektro_bud\\00_elektro_bud.csproj",
+        "projectPath": "D:\\PracowniaProjektowaniaAplikacjiDesktopowych\\projekty\\00_elektro_bud\\00_elektro_bud.csproj",
         "packagesPath": "C:\\Users\\alako\\.nuget\\packages\\",
-        "outputPath": "D:\\00_elektro_bud\\obj\\",
+        "outputPath": "D:\\PracowniaProjektowaniaAplikacjiDesktopowych\\projekty\\00_elektro_bud\\obj\\",
         "projectStyle": "PackageReference",
         "configFilePaths": [
           "C:\\Users\\alako\\AppData\\Roaming\\NuGet\\NuGet.Config",

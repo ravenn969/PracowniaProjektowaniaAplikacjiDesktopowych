@@ -1,0 +1,104 @@
+﻿<Window
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008" xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" mc:Ignorable="d" x:Class="SerwisRowerowyWPF.MainWindow"
+        Title="Serwis rowerowy – zlecenia"
+        Width="684" Height="350"
+        MinWidth="650" MinHeight="330"
+        WindowStartupLocation="CenterScreen"
+        Background="WhiteSmoke"
+        FontFamily="Segoe UI" FontSize="11">
+
+    <Grid Margin="8">
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="188"/>
+            <ColumnDefinition Width="Auto"/>
+            <ColumnDefinition/>
+        </Grid.ColumnDefinitions>
+
+        <GroupBox Grid.Column="0" Header="Przyjęcie roweru" Padding="7" Background="White" BorderBrush="LightGray" >
+
+            <StackPanel>
+                <TextBlock Text="Klient"/>
+                <TextBox x:Name="KlientBox"/>
+                <TextBlock Text="Telefon"/>
+                <TextBox x:Name="TelefonBox"/>
+                <TextBlock Text="Rower (marka i model)"/>
+                <TextBox x:Name="RowerBox"/>
+                <TextBlock Text="Opis usterki"/>
+                <TextBox x:Name="UsterkiBox" Height="34" TextWrapping="Wrap" AcceptsReturn="True" VerticalContentAlignment="Top"/>
+                <TextBlock Text="Usługi (wybierz kilka)"/>
+                <ListBox x:Name="UslugiList" Height="63" SelectionMode="Multiple" FontSize="10" SelectionChanged="ServicesList_SelectionChanged" />
+                <TextBlock x:Name="KosztText" Text="Koszt: "  FontWeight="Bold"/>
+                <Button Content="Przyjmij" HorizontalAlignment="Left" Padding="12,3" Click="Accept_Click" Background="DeepSkyBlue" Foreground="White"/>
+            </StackPanel>
+        </GroupBox>
+        <Grid Grid.Column="2">
+            <Grid.RowDefinitions>
+                <RowDefinition Height="Auto"/>
+                <RowDefinition Height="*"/>
+                <RowDefinition Height="Auto"/>
+            </Grid.RowDefinitions>
+            <Grid>
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="Auto"/>
+                    <ColumnDefinition Width="Auto"/>
+                    <ColumnDefinition Width="*"/>
+                    <ColumnDefinition Width="Auto"/>
+                </Grid.ColumnDefinitions>
+
+                <TextBlock Text="Pokaż:" VerticalAlignment="Center"/>
+
+                <ComboBox x:Name="FilterBox" Grid.Column="1" SelectedIndex="0" SelectionChanged="FilterBox_SelectionChanged" Grid.ColumnSpan="2" Margin="5,0,239,3">
+
+                    <ComboBoxItem Content="Wszystkie"/>
+                    <ComboBoxItem Content="Nieodebrane"/>
+                    <ComboBoxItem Content="Gotowe"/>
+                    <ComboBoxItem Content="WNaprawie"/>
+                </ComboBox>
+
+                <TextBlock x:Name="PendingText" Grid.Column="3" Text="Nieodebrane zlecenia: " VerticalAlignment="Center"/>
+
+            </Grid>
+            <DataGrid x:Name="OrdersGrid" Grid.Row="1" AutoGenerateColumns="False" CanUserAddRows="False" IsReadOnly="True" SelectionMode="Extended" SelectionUnit="FullRow" HeadersVisibility="Column" GridLinesVisibility="All" RowHeaderWidth="0" FontSize="10" SelectionChanged="OrdersGrid_SelectionChanged">
+
+                <DataGrid.Columns>
+                    <DataGridTextColumn Header="Nr"
+                        Binding="{Binding Number}" Width="25"/>
+                    <DataGridTextColumn Header="Klient"
+                        Binding="{Binding Client}" Width="*"/>
+                    <DataGridTextColumn Header="Telefon"
+                        Binding="{Binding Phone}" Width="82"/>
+                    <DataGridTextColumn Header="Rower"
+                        Binding="{Binding Bike}" Width="*"/>
+                    <DataGridTextColumn Header="Przyjęto"
+                        Binding="{Binding Received}" Width="72"/>
+                    <DataGridTextColumn Header="Status"
+                        Binding="{Binding Status}" Width="75"/>
+                    <DataGridTextColumn Header="Koszt"
+                        Binding="{Binding Cost, StringFormat=\{0:0.00\} zł}" Width="60"/>
+                </DataGrid.Columns>
+            </DataGrid>
+
+            <Grid Grid.Row="2">
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="Auto"/>
+                    <ColumnDefinition Width="Auto"/>
+                    <ColumnDefinition Width="*"/>
+                    <ColumnDefinition Width="Auto"/>
+                </Grid.ColumnDefinitions>
+
+                <TextBlock Text="Status zaznaczonego:" VerticalAlignment="Center"/>
+
+                <ComboBox x:Name="StatusBox" Grid.Column="1" Width="90" SelectionChanged="StatusBox_SelectionChanged" Grid.ColumnSpan="2" Margin="5,3,271,-3">
+                    <ComboBoxItem Content="WNaprawie"/>
+                    <ComboBoxItem Content="Gotowe"/>
+                    <ComboBoxItem Content="Przyjęte"/>
+                    <ComboBoxItem Content="Odebrane"/>
+                </ComboBox>
+
+                <Button Grid.Column="2" Content="Usuń zaznaczone" Background="White" Foreground="Black" Click="Delete_Click" Margin="269,3,0,-2"/>
+            </Grid>
+        </Grid>
+    </Grid>
+</Window>

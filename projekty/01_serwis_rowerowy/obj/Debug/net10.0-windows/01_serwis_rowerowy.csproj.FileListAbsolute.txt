@@ -1,0 +1,9 @@
+D:\01_serwis_rowerowy\obj\Debug\net10.0-windows\MainWindow.baml
+D:\01_serwis_rowerowy\obj\Debug\net10.0-windows\MainWindow.g.cs
+D:\01_serwis_rowerowy\obj\Debug\net10.0-windows\App.g.cs
+D:\01_serwis_rowerowy\obj\Debug\net10.0-windows\01_serwis_rowerowy_MarkupCompile.cache
+D:\01_serwis_rowerowy\obj\Debug\net10.0-windows\01_serwis_rowerowy.g.resources
+D:\01_serwis_rowerowy\obj\Debug\net10.0-windows\01_serwis_rowerowy.GeneratedMSBuildEditorConfig.editorconfig
+D:\01_serwis_rowerowy\obj\Debug\net10.0-windows\01_serwis_rowerowy.AssemblyInfoInputs.cache
+D:\01_serwis_rowerowy\obj\Debug\net10.0-windows\01_serwis_rowerowy.AssemblyInfo.cs
+D:\01_serwis_rowerowy\obj\Debug\net10.0-windows\01_serwis_rowerowy.csproj.CoreCompileInputs.cache
