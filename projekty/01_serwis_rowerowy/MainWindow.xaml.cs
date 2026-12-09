@@ -1,4 +1,6 @@
-﻿using System.Text;
+﻿using SerwisRowerowy.Models;
+using System.Collections.ObjectModel;
+using System.Text;
 using System.Windows;
 using System.Windows.Controls;
 using System.Windows.Data;
@@ -9,16 +11,15 @@ using System.Windows.Media.Imaging;
 using System.Windows.Navigation;
 using System.Windows.Shapes;
 
-namespace _01_serwis_rowerowy
+namespace SerwisRowerowy
 {
-    /// <summary>
-    /// Interaction logic for MainWindow.xaml
-    /// </summary>
     public partial class MainWindow : Window
     {
+        ObservableCollection<Zlecenie> ListaZlecen = new ObservableCollection<Zlecenie>();
         public MainWindow()
         {
             InitializeComponent();
+            dgZlecenia.ItemsSource = ListaZlecen;
         }
     }
 }
