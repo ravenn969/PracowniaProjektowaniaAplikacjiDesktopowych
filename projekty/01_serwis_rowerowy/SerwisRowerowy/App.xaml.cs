@@ -2,7 +2,7 @@
 using System.Data;
 using System.Windows;
 
-namespace _01_serwis_rowerowy
+namespace SerwisRowerowy
 {
     /// <summary>
     /// Interaction logic for App.xaml
