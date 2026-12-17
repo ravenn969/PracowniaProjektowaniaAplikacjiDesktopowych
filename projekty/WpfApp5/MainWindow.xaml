@@ -1,0 +1,27 @@
+﻿<Window x:Class="WpfApp5.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:WpfApp5"
+        mc:Ignorable="d"
+        Title="MainWindow" Height="300" Width="700">
+    <Grid>
+        <DatePicker x:Name="datePicker" HorizontalAlignment="Left" Margin="457,148,0,0" VerticalAlignment="Top" Height="50" Width="146"/>
+        <Button Click="Dodaj_Click" Content="Dodaj" x:Name="dodajBtn" HorizontalAlignment="Left" Margin="470,221,0,0" VerticalAlignment="Top" Height="35" Width="120"/>
+        <Label Content="Tytuł:" HorizontalAlignment="Center" Margin="0,40,0,0" VerticalAlignment="Top" Height="54" Width="126" FontSize="20" HorizontalContentAlignment="Center"/>
+        <Label Content="Termin:" HorizontalAlignment="Center" Margin="0,148,0,0" VerticalAlignment="Top" Height="50" Width="126" FontSize="20" HorizontalContentAlignment="Center"/>
+        <ListView x:Name="wyswietlList" d:ItemsSource="{d:SampleData ItemCount=5}" Margin="0,0,527,0">
+            <ListView.View>
+                <GridView>
+                    <GridViewColumn   Header="Tytuł:"
+                                      DisplayMemberBinding="{Binding Tytul}"/>
+                    <GridViewColumn Header="Termin:"
+                                    DisplayMemberBinding="{Binding Termin}"/>
+                </GridView>
+            </ListView.View>
+        </ListView>
+        <TextBox x:Name="tytulBox" HorizontalAlignment="Left" Margin="453,40,0,0" TextWrapping="Wrap" VerticalAlignment="Top" Width="154" Height="30"/>
+
+    </Grid>
+</Window>
